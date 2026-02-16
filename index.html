@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Product $Peru — Premium products from Peru shipped worldwide. Authentic quality, global shipping, 30-day guarantee.">
+  <meta name="keywords" content="Peru products, international ecommerce, global shipping, premium goods">
+  <meta name="author" content="Product $Peru">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Product $Peru — Premium Peruvian Products Worldwide">
+  <meta property="og:description"
+    content="Discover authentic premium products from Peru. Fast global shipping, 30-day money-back guarantee.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://productperu.com">
+  <meta property="og:image" content="https://productperu.com/og-image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Product $Peru — Premium Peruvian Products Worldwide">
+  <meta name="twitter:description"
+    content="Discover authentic premium products from Peru. Fast global shipping, 30-day money-back guarantee.">
+
+  <title>Product $Peru — Premium Products from Peru to the World</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Supabase -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" role="banner">
+    <a href="/" class="logo" aria-label="Product $Peru Home">
+      🇵🇪 Product <span>$Peru</span>
+    </a>
+    <nav>
+      <ul class="nav-links" role="navigation">
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#order" class="nav-cta">Order Now</a></li>
+        <li><a href="/admin.html" class="btn btn-sm btn-secondary"
+            style="margin-left: 1rem; border: 1px solid var(--border-accent); color: var(--accent); padding: 0.4rem 0.8rem; border-radius: var(--radius-sm);">Dashboard</a>
+        </li>
+      </ul>
+    </nav>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&times;</button>
+    <a href="#benefits">Benefits</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#order" class="btn btn-primary" style="margin: 1rem;">Order Now</a>
+    <a href="/admin.html" style="color: var(--accent); border-top: 1px solid var(--border); padding-top: 1rem;">Admin
+      Dashboard</a>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Now Shipping Worldwide
+      </div>
+      <h1>
+        Discover the Finest<br>
+        <span class="highlight">Peruvian Products</span><br>
+        Delivered to Your Door
+      </h1>
+      <p class="hero-subtitle">
+        Authentic, premium-quality goods sourced directly from Peru.
+        Experience unmatched quality with fast worldwide shipping and a 30-day money-back guarantee.
+      </p>
+      <div class="hero-actions">
+        <a href="#order" class="btn btn-primary">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          Order Now
+        </a>
+        <a href="#benefits" class="btn btn-secondary">Learn More ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENEFITS ============ -->
+  <section class="section section-alt" id="benefits">
+    <div class="container">
+      <span class="section-label reveal">Why Choose Us</span>
+      <h2 class="section-title reveal">Premium Quality, Global Standards</h2>
+      <p class="section-subtitle reveal">Every product goes through rigorous quality checks to ensure you receive
+        nothing but the best.</p>
+
+      <div class="benefits-grid">
+        <!-- Benefit 1: Authenticity -->
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </div>
+          <h3>100% Authentic</h3>
+          <p>Sourced directly from verified Peruvian artisans and producers. No middlemen, no counterfeits.</p>
+        </div>
+
+        <!-- Benefit 2: Fast Shipping -->
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" />
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+              <circle cx="5.5" cy="18.5" r="2.5" />
+              <circle cx="18.5" cy="18.5" r="2.5" />
+            </svg>
+          </div>
+          <h3>Fast Global Shipping</h3>
+          <p>We ship to 190+ countries. Track your order in real-time with our reliable logistics partners.</p>
+        </div>
+
+        <!-- Benefit 3: Premium Quality -->
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <h3>Premium Quality</h3>
+          <p>Every item is carefully inspected and packaged to meet the highest international standards.</p>
+        </div>
+
+        <!-- Benefit 4: Secure Payments -->
+        <div class="benefit-card reveal">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+              <line x1="1" y1="10" x2="23" y2="10" />
+            </svg>
+          </div>
+          <h3>Secure Checkout</h3>
+          <p>Your payment information is protected with bank-level encryption. Shop with total confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <span class="section-label reveal">Social Proof</span>
+      <h2 class="section-title reveal">Loved by Customers Worldwide</h2>
+      <p class="section-subtitle reveal">Join thousands of satisfied customers who trust Product $Peru for authentic
+        Peruvian goods.</p>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card reveal">
+          <div class="stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+              class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-text">"The quality exceeded my expectations. I ordered alpaca wool scarves — they
+            arrived in perfect condition, beautifully packaged. Absolutely worth every penny."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SM</div>
+            <div class="author-info">
+              <h4>Sarah Mitchell</h4>
+              <p>New York, USA</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card reveal">
+          <div class="stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+              class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-text">"Fast shipping to Germany, excellent communication, and the products are truly
+            authentic. This is my third order and I keep coming back."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">KW</div>
+            <div class="author-info">
+              <h4>Klaus Weber</h4>
+              <p>Berlin, Germany</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card reveal">
+          <div class="stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+              class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-text">"I was hesitant about ordering internationally, but Product $Peru made it
+            seamless. The 30-day guarantee gave me confidence. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">YT</div>
+            <div class="author-info">
+              <h4>Yuki Tanaka</h4>
+              <p>Tokyo, Japan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST ============ -->
+  <section class="section section-alt" id="trust">
+    <div class="container">
+      <span class="section-label reveal">Our Promise</span>
+      <h2 class="section-title reveal">Shop with Complete Confidence</h2>
+      <p class="section-subtitle reveal">We stand behind every product with ironclad guarantees.</p>
+
+      <div class="trust-badges">
+        <!-- 30-Day Guarantee -->
+        <div class="trust-badge reveal">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </div>
+          <h3>30-Day Money-Back Guarantee</h3>
+          <p>Not satisfied? Get a full refund within 30 days — no questions asked.</p>
+        </div>
+
+        <!-- Secure Checkout -->
+        <div class="trust-badge reveal">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <h3>Secure Checkout Ready</h3>
+          <p>256-bit SSL encryption protects your payment data on every transaction.</p>
+        </div>
+
+        <!-- Worldwide Shipping -->
+        <div class="trust-badge reveal">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+          </div>
+          <h3>Worldwide Shipping</h3>
+          <p>We deliver to 190+ countries with tracked, insured shipping on every order.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ORDER FORM ============ -->
+  <section class="order-section" id="order">
+    <div class="container" style="text-align:center;">
+      <span class="section-label reveal">Place Your Order</span>
+      <h2 class="section-title reveal">Ready to Experience Peru?</h2>
+      <p class="section-subtitle reveal">Fill in your details below and we'll get your order started. Fast, secure, and
+        hassle-free.</p>
+
+      <div class="form-wrapper reveal">
+        <!-- Main Form Body -->
+        <div id="orderBody">
+          <form id="leadForm" novalidate>
+            <div class="form-grid">
+              <!-- Full Name -->
+              <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" placeholder="John Doe" required autocomplete="name">
+                <span class="error-msg">Please enter your full name</span>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required
+                  autocomplete="email">
+                <span class="error-msg">Please enter a valid email</span>
+              </div>
+
+              <!-- WhatsApp -->
+              <div class="form-group">
+                <label for="whatsapp">WhatsApp Number</label>
+                <input type="tel" id="whatsapp" name="whatsapp" placeholder="+1 234 567 8900" autocomplete="tel">
+                <span class="error-msg">Please enter a valid number</span>
+              </div>
+
+              <!-- Country -->
+              <div class="form-group">
+                <label for="country">Country *</label>
+                <select id="country" name="country" required>
+                  <option value="">Select your country</option>
+                </select>
+                <span class="error-msg">Please select your country</span>
+              </div>
+
+              <!-- Product -->
+              <div class="form-group full-width">
+                <label for="product">Product *</label>
+                <select id="product" name="product" required>
+                  <option value="">Select a product</option>
+                  <option value="Alpaca Wool Scarf">Alpaca Wool Scarf — $89</option>
+                  <option value="Peruvian Coffee Bundle">Peruvian Coffee Bundle — $49</option>
+                  <option value="Handmade Ceramics Set">Handmade Ceramics Set — $129</option>
+                  <option value="Organic Maca Powder">Organic Maca Powder — $34</option>
+                  <option value="Premium Pisco Collection">Premium Pisco Collection — $99</option>
+                </select>
+                <span class="error-msg">Please select a product</span>
+              </div>
+
+              <!-- Honeypot -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="website">Website</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+            </div>
+
+            <div class="form-submit-area">
+              <button type="submit" class="btn btn-primary" id="submitBtn">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 2L11 13" />
+                  <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+                Submit Order
+              </button>
+              <p class="form-note">🔒 Your information is 100% secure and will never be shared.</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Success Message (initially hidden) -->
+        <div id="orderSuccess" style="display: none; text-align: center; padding: var(--space-xl) 0;">
+          <div style="font-size: 3rem; margin-bottom: var(--space-md);">🎉</div>
+          <h3 style="margin-bottom: var(--space-sm);">Order Details Received!</h3>
+          <p style="color: var(--text-secondary); margin-bottom: var(--space-xl);">
+            Thank you, <span id="successName"></span>. We've received your information and are preparing your order.
+          </p>
+          <div style="display: flex; flex-direction: column; gap: var(--space-md); align-items: center;">
+            <button class="btn btn-primary" id="payNowBtn">Pay Now with Stripe</button>
+            <button class="btn-clear" onclick="location.reload()" style="font-size: 0.85rem;">Send another
+              order</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAY NOW (Stripe-Ready) ============ -->
+  <section class="pay-section" id="pay">
+    <div class="container">
+      <div class="pay-card reveal">
+        <h3>💳 Ready to Pay?</h3>
+        <p>Secure payment powered by Stripe. Complete your purchase in seconds.</p>
+        <button class="btn btn-pay" id="payNowBtn">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+            <line x1="1" y1="10" x2="23" y2="10" />
+          </svg>
+          Pay Now — Secure Checkout
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>&copy; 2026 Product $Peru. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Contact</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOAT ============ -->
+  <a href="https://wa.me/51999999999" target="_blank" rel="noopener noreferrer" class="whatsapp-float"
+    aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <!-- ============ TOAST ============ -->
+  <div class="toast" id="toast"></div>
+
+  <!-- App Script -->
+  <script src="app.js"></script>
+</body>
+
+</html>

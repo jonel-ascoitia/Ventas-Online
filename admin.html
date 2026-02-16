@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Product $Peru</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============ DASHBOARD ============ -->
+    <main class="admin-dashboard active" id="dashboard">
+        <!-- Admin Header -->
+        <header class="admin-header">
+            <a href="/" class="logo">
+                🇵🇪 Product <span>$Peru</span> — Dashboard
+            </a>
+            <a href="/" class="btn-clear" style="padding: 0.5rem 1rem; text-decoration: none;">Back to Site</a>
+        </header>
+
+        <div class="admin-body">
+            <!-- Stats -->
+            <div class="stats-grid" id="statsGrid">
+                <div class="stat-card">
+                    <div class="stat-label">Total Leads</div>
+                    <div class="stat-value" id="statTotal">—</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Leads Today</div>
+                    <div class="stat-value" id="statToday">—</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Top Country</div>
+                    <div class="stat-value" id="statCountry">—</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Traffic Source</div>
+                    <div class="stat-value" id="statSource">—</div>
+                </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters-bar">
+                <div class="filter-group">
+                    <label>From:</label>
+                    <input type="date" id="filterFrom">
+                </div>
+                <div class="filter-group">
+                    <label>To:</label>
+                    <input type="date" id="filterTo">
+                </div>
+                <button class="btn-filter" id="applyFilter">Apply Filter</button>
+                <button class="btn-clear" id="clearFilter">Reset</button>
+                <button class="btn-export" id="exportCsv">Export CSV</button>
+            </div>
+
+            <!-- Table -->
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Customer Name</th>
+                            <th>Email</th>
+                            <th>Country</th>
+                            <th>Product</th>
+                            <th>Date</th>
+                            <th>Source</th>
+                            <th>Referrer</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leadsBody">
+                        <!-- Data injected by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Script -->
+    <script src="admin.js"></script>
+</body>
+
+</html>
